@@ -1,8 +1,11 @@
+/* Import Google Font (must be first!) */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@400;600;700;900&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-
+/* Apply font globally */
 body {
-font-family: sans-serif;
+  font-family: "Cormorant SC", sans-serif;
 }

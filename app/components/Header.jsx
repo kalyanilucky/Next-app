@@ -25,11 +25,11 @@ export default function Header() {
         >
           {isWebsiteView ? (
             <>
-              <div className="flex items-center space-x-8">
+              <div className="flex items-center space-x-8 font-cormorant font-black">
                 <span className="text-[red] hover:text-blue-600 transition">
                   HOME
                 </span>
-                <span className="font-bold hover:text-blue-600 px-[30px] transition">
+                <span className="font-bold hover:text-blue-600 px-[30px] transition ">
                   LUXURY VILLAS AT SPECIAL PRICE
                 </span>
                 <span className="font-bold hover:text-blue-600 transition">
@@ -73,7 +73,7 @@ export default function Header() {
       {!isWebsiteView && (
         <>
           <div
-            className={`fixed top-0 left-0 w-full h-full bg-black/50 transition-opacity duration-300 ${menuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
+            className={`fixed top-0 left-0 w-full h-full bg-black/50 transition-opacity duration-300 ${menuOpen ? "opacity-100" : "opacity-0 pointer-events-none font-cormorant font-black"
               }`}
             onClick={() => setMenuOpen(false)}
           ></div>
